@@ -1,0 +1,13 @@
+﻿method,protocol,paper_mean_percent,paper_sample_sd_percent,status,vector_ids,observed_mean_sd_percent
+FBCSP-SVM,HO,60.79,13.68,no_subject_vector_found,,
+FBCSP-SVM,LOSO,65.55,8.17,no_subject_vector_found,,
+Deep ConvNet,HO,63.80,15.64,no_subject_vector_found,,
+Deep ConvNet,LOSO,66.25,8.97,statistics_match_protocol_or_test_unverified,deepconv_significance; deepconv_max; deepconv_last,deepconv_significance=66.25000000 +/- 8.96889278; deepconv_max=66.25000000 +/- 8.96889278; deepconv_last=78.57407407 +/- 11.84347898
+EEGNet,HO,66.12,15.68,no_subject_vector_found,,
+EEGNet,LOSO,64.87,10.72,historical_candidates_only,eegnet_legacy; eegnet_last,eegnet_legacy=64.87703704 +/- 8.75251568; eegnet_last=68.50000000 +/- 10.71940578
+EEG-Inception,HO,66.67,14.32,no_subject_vector_found,,
+EEG-Inception,LOSO,64.70,14.03,statistics_match_protocol_or_test_unverified,eeginception_max; eeginception_legacy,eeginception_max=64.70370370 +/- 14.02912016; eeginception_legacy=59.39814815 +/- 12.22176362
+DMSACNN,HO,68.90,14.96,no_subject_vector_found,,
+DMSACNN,LOSO,70.51,12.54,historical_candidates_only,dmsa_legacy; dmsa_median,dmsa_legacy=69.53577407 +/- 11.35019567; dmsa_median=73.75000000 +/- 11.58449273
+MASSANet,HO,60.72,16.45,protocol_and_statistics_match,massanet_seed42_ho,massanet_seed42_ho=60.72222222 +/- 16.45395710
+MASSANet,LOSO,65.28,11.97,protocol_and_statistics_match,massanet_seed42_loso,massanet_seed42_loso=65.27777778 +/- 11.96916899
