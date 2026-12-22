@@ -1,0 +1,7 @@
+﻿Model,Protocol,Status,ExpectedSubjects,VerifiedSubjects,PaperMeanPct,PaperSampleSDPct,RecomputedMeanPct,RecomputedSampleSDPct,RequiredMetric,RequiredSplit,HistoricalAggregateMeanPct,HistoricalAggregateReportedSDPct,ReviewedSources,Notes
+FBCSP-SVM,LOSO,missing,54,0,65.55,8.17,,,分类测试准确率,训练及验证排除留出受试者，留出受试者独立测试,67.80,8.17,历史 OpenBMI 汇总工作簿 | 会议论文主表 | 历史基线脚本 train_fbcsp_svm.py,旧 OpenBMI 工作簿 LOSO 行为汇总值。历史运行脚本对其他 53 人的训练文件拟合，对留出者的测试文件评分。未发现可对应论文的 54 人输出。
+FBCSP-SVM,HO,missing,54,0,60.79,13.68,,,分类测试准确率,同一受试者第一会话训练及验证，第二会话测试,60.79,15.33,历史 OpenBMI 汇总工作簿 | 会议论文主表 | 历史基线脚本 train_fbcsp_svm.py,旧工作簿的 HO 均值相同，离散度不同。工作簿无被试行和划分清单。历史 FBCSP 运行脚本使用跨被试划分。
+Deep ConvNet,HO,missing,54,0,63.80,15.64,,,分类测试准确率,同一受试者第一会话训练及验证，第二会话测试,64.80,16.54,历史 OpenBMI 汇总工作簿 | 会议论文主表 | 历史基线脚本 train_deepconv.py,旧工作簿只有 HO 汇总值。历史训练代码读取其他 53 人的训练文件，以及留出者的测试文件，无法支持同人 HO。
+EEGNet,HO,missing,54,0,66.12,15.68,,,分类测试准确率,同一受试者第一会话训练及验证，第二会话测试,67.78,15.40,历史 OpenBMI 汇总工作簿 | 会议论文主表,旧工作簿只有 HO 汇总值。未发现同时带有 54 个编号、会话划分和独立测试指标准据的记录。
+EEG-Inception,HO,missing,54,0,66.67,14.32,,,分类测试准确率,同一受试者第一会话训练及验证，第二会话测试,67.05,14.49,历史 OpenBMI 汇总工作簿 | 会议论文主表 | 历史基线脚本 train_inception.py,旧工作簿只有 HO 汇总值。名称含 cross_session 的历史训练脚本排除目标受试者的训练数据。
+DMSACNN,HO,missing,54,0,68.90,14.96,,,分类测试准确率,同一受试者第一会话训练及验证，第二会话测试,70.90,15.66,历史 OpenBMI 汇总工作簿 | 会议论文主表 | 历史基线脚本 train_DMSA.py,旧工作簿只有 HO 汇总值。历史训练脚本对其他受试者训练，未找到该 HO 划分的独立测试输出。
